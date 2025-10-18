@@ -1,0 +1,39 @@
+.ant-layout {
+  height: 100vh;
+}
+
+.ant-layout-header {
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+}
+
+.ant-layout-sider {
+  overflow-y: auto;
+}
+
+.ant-layout-content {
+  overflow-y: auto;
+}
+
+.ant-image {
+  display: block;
+  width: 100%;
+}
+
+.ant-card-cover {
+  padding: 16px;
+  background: #fafafa;
+}
+
+.ant-card-actions {
+  background: #fff;
+}
+
+.ant-progress {
+  margin-bottom: 0;
+}
+
+.ant-modal-body {
+  padding: 0;
+}

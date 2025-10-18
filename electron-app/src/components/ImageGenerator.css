@@ -1,0 +1,94 @@
+.image-generator-container {
+  padding: 12px;
+}
+
+.generator-card,
+.generated-images-card {
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.generator-card {
+  background: #fafafa;
+}
+
+.preset-prompts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.preset-prompts .ant-btn {
+  flex: 0 0 auto;
+  max-width: 100%;
+  white-space: normal;
+  height: auto;
+  padding: 6px 12px;
+  line-height: 1.4;
+}
+
+.images-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.image-card {
+  border-radius: 6px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.image-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.prompt-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #262626;
+  font-size: 12px;
+}
+
+.image-card .ant-card-cover {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.image-card .ant-space {
+  width: 100%;
+  justify-content: space-between;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .images-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+
+  .preset-prompts {
+    flex-direction: column;
+  }
+
+  .preset-prompts .ant-btn {
+    width: 100%;
+  }
+}
+
+/* 加载动画 */
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.ant-spin-spinning {
+  animation: pulse 1.5s ease-in-out infinite;
+}

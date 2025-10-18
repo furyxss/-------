@@ -1,0 +1,18 @@
+Flask>=3.0.0
+Flask-CORS>=4.0.0
+Flask-SocketIO>=5.3.0
+Pillow>=10.0.0
+paddlepaddle>=2.5.0
+paddleocr>=2.7.0
+python-socketio>=5.10.0
+opencv-python>=4.5.0
+numpy<2.0,>=1.21.0
+scipy>=1.7.0
+huggingface-hub>=0.16.0,<0.17.0
+transformers>=4.30.0
+torch>=2.0.0
+lama-cleaner>=0.2.0
+# 火山引擎 Seedream 4.0 官方 SDK
+volcengine-python-sdk[ark]>=0.1.0
+requests>=2.28.0
+python-dotenv>=0.19.0
